@@ -1,0 +1,13 @@
+# Ignore node modules and typical build artifacts inside proj
+node_modules/
+.env
+dist/
+build/
+.DS_Store
+.vscode/
+.idea/
+*.log
+package-lock.json
+yarn.lock
+npm-debug.log
+coverage/
